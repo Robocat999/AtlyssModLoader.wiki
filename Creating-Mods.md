@@ -70,7 +70,7 @@ namespace ExampleMod
             FileLog.Log("The test item postfix is running");
 
             // Create a new Item object
-            ScriptableStandardItem testItem = ScriptableObject.CreateInstance<ScriptableStandardItem>();
+            ScriptableTradeItem testItem = ScriptableObject.CreateInstance<ScriptableTradeItem>();
             testItem._vendorValue = 1;
             testItem._vendorCost = 2;
             testItem._itemName = "Example Mod Item";
@@ -98,7 +98,7 @@ namespace ExampleMod
     class Drop_Item_Patch
     {
         // Note that this is a Prefix patch, and will run *before* the orginal function starts
-        [HarmonyPatch(typeof(ItemDropEntity), "Server_DropItem")]
+        [HarmonyPatch(typeof(ItemDropEntity), "Client_DropItems")]
         [HarmonyPrefix]
         public static void Server_DropItem(ItemDropEntity __instance)
         {
@@ -106,7 +106,7 @@ namespace ExampleMod
 
             // Recreate the ealier item
             // This duplication is done for ease of understanding. In a real mod, avoid this kind of manual duplication
-            ScriptableStandardItem testItem = ScriptableObject.CreateInstance<ScriptableStandardItem>();
+            ScriptableTradeItem testItem = ScriptableObject.CreateInstance<ScriptableTradeItem>();
             testItem._vendorValue = 1;
             testItem._vendorCost = 2;
             testItem._itemName = "Example Mod Item";
