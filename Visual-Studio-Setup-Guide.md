@@ -19,3 +19,5 @@ This is a **Work in Progress** and presently **unfinished**.
 10. Select the "Browse" tab and search "Harmony". "Lib.Harmony" should appear. Install this library to the project
 11. Right click on your project, select add, then select project reference.
 12. In the project refrence screen, browse to the file "Assembly-CSharp.dll" located in the folder ATLYSS/ATLYSS_Data/Managed. If you do not know where the ATLYSS folder is, go to Atlyss in Steam, click on the gear icon, click on Properties, click on Installed Filese, and finally, click Browse. This will open the ATLYSS folder in a new file explorer.
+
+You now have a Visual Studio 2022 solution cappable of making mods compatiable with the Atlyss Mod Loader! Please see the [Creating Mods](https://github.com/Robocat999/AtlyssModLoader/wiki/Creating-Mods) page for an explanation on basic modding.
