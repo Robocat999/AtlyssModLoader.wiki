@@ -4,6 +4,8 @@ Modding ATLYSS through the AtlyssModLoader will require some setup for the codin
 2. The ability to compile to a .dll with Net Framework 4.x. Net Framework 4.6 is what AtlyssModLoader is released with. Visual Studio 2022 can be set to 4.6 in the project properties.
 3. An IDE which can pull in outside references. This lets you reference types from Unity and ATLYSS. Visual Studio 2022 can do this.
 
+If you require a more detailed setup guide, check out the [Visual Studio Setup Guide](https://github.com/Robocat999/AtlyssModLoader/wiki/Visual-Studio-Setup-Guide)!
+
 ### Baseline Mod Framework
 Every mod should have at minimum four things:
 1. A `public static class`. Avoid using class names that appear in ATLYSS, as it uses the global namespace.
