@@ -73,7 +73,6 @@ namespace ExampleMod
 
             // Create a new Item object
             ScriptableTradeItem testItem = ScriptableObject.CreateInstance<ScriptableTradeItem>();
-            testItem._vendorValue = 1;
             testItem._vendorCost = 2;
             testItem._itemName = "Example Mod Item";
             testItem._itemDescription = "Wow, what a drop!";
@@ -109,7 +108,6 @@ namespace ExampleMod
             // Recreate the ealier item
             // This duplication is done for ease of understanding. In a real mod, avoid this kind of manual duplication
             ScriptableTradeItem testItem = ScriptableObject.CreateInstance<ScriptableTradeItem>();
-            testItem._vendorValue = 1;
             testItem._vendorCost = 2;
             testItem._itemName = "Example Mod Item";
             testItem._itemDescription = "Wow, what a drop!";
