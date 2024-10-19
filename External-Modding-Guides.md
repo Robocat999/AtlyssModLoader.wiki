@@ -3,3 +3,4 @@ Have your own guide and would like it displayed here? Get in touch on Discord! W
 ***
 ### Atlyss Specific Guides
 [Slap's guide to Modding Models](https://docs.google.com/document/d/1S6pqSdnCDjiL6O1JoVRHqqZKhiYkfcmys-ipleCzo88/edit?usp=sharing )
+[Slap's guide to Texture Swapping](https://docs.google.com/document/d/1W69HCHcvZTKCSSViQ3KHnXDnmOsWEswQJVZqij5iKpI/edit?usp=sharing)
