@@ -13,3 +13,8 @@ This guide is intended to help guide users through a basic requirement of moddin
 [dotPeek](https://www.jetbrains.com/decompiler/) - An extremely robust decompiler, part of IntelliJ's line of software. Though it can be a bit slower, it's full of powerful features.
 
 Any of the above software should perform well in the role of decompilation, and can be chosen between based on personal preference.
+
+### Decompilation Basics
+Decompilation tools like the ones listed above should have a prompt somewhere for files to decompile. The file to decompile for Atlyss is the `Assembly-CSharp.dll` file. This file can be found in `ATLYSS/ATLYSS_Data/Managed`.
+
+Once the file is decompiled, there should be a varity of drop downs in the programs exploerer. This is typically on the left-hand side. 
