@@ -1,3 +1,10 @@
+# This loader is deprecated! Please use [BepInEx v5.4.23.2](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.2)
+
+See the README on the homepage for more information.
+(This guide does still hold relevant info. It will have a more formal home soon)
+
+---
+
 ### Guide Overview
 This guide is intended to help guide users through a basic requirement of modding, the ability to read the source code of the game. 
 
