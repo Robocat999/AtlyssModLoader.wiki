@@ -1,3 +1,9 @@
+# This loader is deprecated! Please use [BepInEx v5.4.23.2](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.2)
+
+See the README on the homepage for more information.
+
+---
+
 ### Initial Setup
 Modding ATLYSS through the AtlyssModLoader will require some setup for the coding environment.
 1. A method of patching code. [Harmony](https://github.com/pardeike/Harmony) is the recommended library for handling this, and the mod loader is built with it in mind. Visual Studio 2022 can import Harmony using NuGet.
