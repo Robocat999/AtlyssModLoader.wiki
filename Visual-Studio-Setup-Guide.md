@@ -1,3 +1,9 @@
+# This loader is deprecated! Please use [BepInEx v5.4.23.2](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.2)
+
+See the README on the homepage for more information.
+
+---
+
 ### Guide Overview
 This guide seeks to aid users in setting up a coding environment through step-by-step instructions. In particular, users with little prior experience in coding should find this helpful.
 
