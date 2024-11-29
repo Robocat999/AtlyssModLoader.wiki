@@ -18,6 +18,3 @@ Have an existing AtlyssModLoader Mod and need to convert it to BepInEx? These st
 ### Optional but recommended things 
 - Add tag to main class header [BepInProcess("ATLYSS.exe")]
   - This limits the mod to only running on ATLYSS.
-- Remove the Harmony class declaration as an object.
-- Use Harmony.CreateAndPatchAll(Assembly.GetExecutingAssembly()); to replaceharmony.PatchAll()
-  - The parameter to CreateAndPatchAll can seemingly also be something like TypeOf(PatchClass) if you have a dedicated patch class. I didn't test this
